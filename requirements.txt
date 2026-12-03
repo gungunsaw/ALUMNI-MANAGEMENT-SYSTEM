@@ -1,0 +1,2 @@
+# Only needed to build the .exe (the app itself uses only the Python standard library)
+pyinstaller
