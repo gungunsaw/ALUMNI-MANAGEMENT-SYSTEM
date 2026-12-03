@@ -1,1 +1,10 @@
+GitHub Repository-
+
 https://github.com/gungunsaw/ALUMNI-MANAGEMENT-SYSTEM
+
+Releases-
+
+https://github.com/gungunsaw/ALUMNI-MANAGEMENT-SYSTEM/releases/tag/v1.0
+
+Please Download AMS.zip file
+Extract and run AMS.exe for Live Demo
